@@ -154,4 +154,15 @@ test('el javascript de la pagina compila, y trae la estrella de favoritos', () =
   assert.match(html, /id="barraFav"/, 'la barra de favoritos');
   assert.match(html, /data-fav=/, 'la estrella en cada ficha');
   assert.match(html, /data-tachar=/, 'y la cruz, que no se puede haber perdido');
+
+  // Los favoritos del repo viajan en la pagina y el script sigue compilando.
+  const conFav = reporteHtml([{
+    busqueda: { check_in: '2026-09-04', los: 1, moneda: 'USD', adultos: 2, ciudad: 'Buenos Aires' },
+    filas: [{ id: 1, nombre: 'Depto lindo', precio: 50, tipo: 'Apartamento', zona: 'Palermo' }],
+    historiales: {},
+  }], { favoritosFijos: { 3524951: { nombre: 'Departamentos Marcelo T' } } });
+  assert.match(conFav, /"3524951":"Departamentos Marcelo T"/);
+  for (const js of [...conFav.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1])) {
+    assert.doesNotThrow(() => new vm.Script(js));
+  }
 });

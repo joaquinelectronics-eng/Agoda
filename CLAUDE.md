@@ -37,9 +37,20 @@ externas.
 `pileta` = 1/0 en cada alojamiento (NULL si la pasada fallo). Agoda no dice si
 es climatizada. La pagina tiene el tilde "con pileta".
 
+## Favoritos
+
+`data/favoritos.json` guarda los que al usuario le encantan. La pagina los marca
+con la estrella la primera vez que se abre en cada navegador (si los saca a
+mano, no vuelven). **Departamentos Marcelo T** (id 3524951, Recoleta) es el que
+mas le gusta: en cada analisis, decir cuanto sale y si esta disponible esa
+noche. Para agregar otro, sumarlo al JSON con su id.
+
+`data/descartados.json` es lo contrario: los que no quiere ver; la pagina no
+los muestra.
+
 ## Estado
 
 Recoleccion automatica prendida de nuevo el 20/10 (estuvo apagada del 24/9 al
-20/10). Muestrea los horizontes de siempre mas `NOCHES_FIJAS` (hoy 11, 12 y 13 de
+20/10). Muestrea los horizontes de siempre mas `NOCHES_FIJAS` (hoy 18, 19 y 20 de
 diciembre) en `recolectar.yml` y `muestra.yml`; mientras queden noches fijas por
 delante, la pagina publicada es de esas. Para apagar: crear `datos/PARAR`.

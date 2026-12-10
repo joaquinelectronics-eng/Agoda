@@ -597,7 +597,7 @@ export function urlesDeFotos(filas, anchoFoto = 320) {
  */
 export function reporteHtml(vistas, {
   generado = new Date(), preseleccion = {}, fragmento = false, nombre = null,
-  fotos = null, anchoFoto = 320, titulo = null,
+  fotos = null, anchoFoto = 320, titulo = null, favoritosFijos = {},
 } = {}) {
   const pestanas = vistas.map((v, i) => {
     const datos = v.filas.map((f) => filaParaWeb(f, {
@@ -797,6 +797,27 @@ function guardarFavoritos() {
   try { localStorage.setItem(CLAVE_FAV, JSON.stringify(favoritos)); } catch (e) {}
 }
 function esFavorito(d) { return Object.prototype.hasOwnProperty.call(favoritos, String(d.id)); }
+
+// Los favoritos guardados en el repo (data/favoritos.json) se marcan solos la
+// primera vez que la pagina se abre en un navegador. Se anota cuales ya se
+// sembraron para que, si los sacas a mano, no vuelvan a aparecer en cada carga.
+var FAV_FIJOS = ${JSON.stringify(Object.fromEntries(Object.entries(favoritosFijos).map(([id, f]) => [id, f.nombre ?? ''])))};
+(function () {
+  var CLAVE_SEMBRADOS = 'agoda-favoritos-sembrados';
+  var sembrados = {};
+  try { sembrados = JSON.parse(localStorage.getItem(CLAVE_SEMBRADOS)) || {}; } catch (e) { sembrados = {}; }
+  var cambio = false;
+  Object.keys(FAV_FIJOS).forEach(function (id) {
+    if (sembrados[id]) return;
+    favoritos[id] = FAV_FIJOS[id];
+    sembrados[id] = 1;
+    cambio = true;
+  });
+  if (cambio) {
+    guardarFavoritos();
+    try { localStorage.setItem(CLAVE_SEMBRADOS, JSON.stringify(sembrados)); } catch (e) {}
+  }
+})();
 function idsFavoritos() { return Object.keys(favoritos); }
 
 function $(id) { return document.getElementById(id); }

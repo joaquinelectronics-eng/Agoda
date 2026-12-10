@@ -42,7 +42,7 @@ env:
   # Las noches que muestra la pagina: hoy, manana y pasado.
   HORIZONTES: '0 1 2'
   # Si hay noches puntuales por delante, la pagina muestra esas.
-  NOCHES_FIJAS: '2026-12-11 2026-12-12 2026-12-13'
+  NOCHES_FIJAS: '2026-12-18 2026-12-19 2026-12-20'
   FILTROS: --moneda USD --paginas todas --silencioso --serie datos
   SOLO: ${{ inputs.solo_pagina }}
 

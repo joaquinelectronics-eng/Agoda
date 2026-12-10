@@ -17,6 +17,7 @@ import { exportarMuestra, importarSerie } from './serie.mjs';
 import * as OUT from './salida.mjs';
 import { miniatura, incrustar, avisoProxy } from './imagenes.mjs';
 import { crearServidor, portada } from './servidor.mjs';
+import { leerFavoritos } from './favoritos.mjs';
 import { descartar, recuperar, leerDescartados, idsDescartados, sinDescartados, rutaDescartados } from './descartados.mjs';
 import {
   c, log, warn, parseFecha, isoDate, num, sleep, haceCuanto, horaCorta,
@@ -640,7 +641,7 @@ async function generarReporte(db, busqueda, op, { ruta = null, silencioso = fals
   const fotos = await resolverFotos(vistas.flatMap((v) => v.filas), op, anchoFoto, { silencioso });
 
   const destino = OUT.guardar(ruta || op.html || `reportes/agoda-${busqueda.check_in}.html`,
-    OUT.reporteHtml(vistas, { preseleccion: pre, fotos, anchoFoto }));
+    OUT.reporteHtml(vistas, { preseleccion: pre, fotos, anchoFoto, favoritosFijos: leerFavoritos() }));
 
   return { destino, filas: vistas[0].filas, pre, comp: vistas[0].comparacion, vistas };
 }

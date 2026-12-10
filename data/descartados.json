@@ -15,6 +15,10 @@
     "nombre": "Palermo",
     "cuando": "2026-10-29T17:55:04.811Z"
   },
+  "9358576": {
+    "nombre": "Casa Gavilán (Casa Gavilan)",
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
   "10303195": {
     "nombre": "Modern & cozy apartment in Palermo",
     "cuando": "2026-10-29T17:55:04.811Z"
@@ -27,6 +31,10 @@
     "nombre": null,
     "cuando": "2026-10-29T17:55:04.811Z"
   },
+  "21759613": {
+    "nombre": null,
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
   "25126073": {
     "nombre": null,
     "cuando": "2026-10-29T17:55:04.811Z"
@@ -34,6 +42,14 @@
   "28227725": {
     "nombre": "CHE LOLITA HOUSE 2",
     "cuando": "2026-10-29T17:55:04.811Z"
+  },
+  "34583378": {
+    "nombre": "PAYSANDU 1 MOVISTAR ARENA Cercania a Estadio River, Velez, GEBA, Movistar arenas,Univesidades, Paler",
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
+  "36147477": {
+    "nombre": "Paysandu 2 La Paternal cercania Palermo,Velez, River,Facultades,Movistar Arenas,Obras,Centro",
+    "cuando": "2026-12-10T02:29:34.858Z"
   },
   "37320423": {
     "nombre": "Departamento Amplio 3 ambientes - Belgrano",
@@ -47,13 +63,29 @@
     "nombre": null,
     "cuando": "2026-10-29T17:55:04.811Z"
   },
+  "50180101": {
+    "nombre": "Alex Apart",
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
   "50229551": {
     "nombre": "Recoleta stop apartment",
     "cuando": "2026-10-29T17:55:04.811Z"
   },
+  "51503292": {
+    "nombre": "Apartamento de 60 m² en Recoleta, con 2 habitación(es) y 1 baño(s) privado(s) (Apartment City Center Recoleta)",
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
+  "51881547": {
+    "nombre": "White Callao",
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
   "52103554": {
     "nombre": null,
     "cuando": "2026-10-29T17:55:04.811Z"
+  },
+  "61866770": {
+    "nombre": "Congreso23",
+    "cuando": "2026-12-10T02:29:34.858Z"
   },
   "61889783": {
     "nombre": "Excelente monoambiente con terraza",
@@ -67,6 +99,10 @@
     "nombre": "Palermo Soho Hostel",
     "cuando": "2026-10-29T17:55:04.812Z"
   },
+  "66176049": {
+    "nombre": "Moderno Departamento 2 Amb en el corazón de BELGRANO (Moderno Departamento 2 Amb en el corazon de BELGRANO)",
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
   "67326641": {
     "nombre": null,
     "cuando": "2026-10-29T17:55:04.812Z"
@@ -74,6 +110,10 @@
   "69190365": {
     "nombre": null,
     "cuando": "2026-10-29T17:55:04.812Z"
+  },
+  "74322633": {
+    "nombre": "Excelente Departamento en Nuñez (Excelente Departamento en Nunez)",
+    "cuando": "2026-12-10T02:29:34.858Z"
   },
   "78308577": {
     "nombre": "Cañitas Style (Canitas Style)",
@@ -126,5 +166,13 @@
   "98090810": {
     "nombre": "Departamento zona Recoleta a 4 cuadras del Obelisco",
     "cuando": "2026-10-29T17:55:04.812Z"
+  },
+  "98815620": {
+    "nombre": "An apartment in an excellent location zona belgrano",
+    "cuando": "2026-12-10T02:29:34.858Z"
+  },
+  "100292834": {
+    "nombre": "Departamento Recoleta",
+    "cuando": "2026-12-10T02:29:34.858Z"
   }
 }

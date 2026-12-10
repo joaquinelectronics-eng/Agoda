@@ -40,6 +40,6 @@ es climatizada. La pagina tiene el tilde "con pileta".
 ## Estado
 
 Recoleccion automatica prendida de nuevo el 20/10 (estuvo apagada del 24/9 al
-20/10). Muestrea los horizontes de siempre mas `NOCHES_FIJAS` (hoy 30 y 31 de
-octubre) en `recolectar.yml` y `muestra.yml`; mientras queden noches fijas por
+20/10). Muestrea los horizontes de siempre mas `NOCHES_FIJAS` (hoy 11, 12 y 13 de
+diciembre) en `recolectar.yml` y `muestra.yml`; mientras queden noches fijas por
 delante, la pagina publicada es de esas. Para apagar: crear `datos/PARAR`.

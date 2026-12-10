@@ -368,5 +368,7 @@ async function idsConFiltro(page, plantilla, filtros, { pausaMs = 1200, maxPagin
       await sleep(pausaMs);
     }
   }
-  return ids;
+  // En Buenos Aires siempre hay ~190 con pileta: cero quiere decir que Agoda no
+  // termino de contestar, no que ninguno tenga. Mejor "no se" que "no tiene".
+  return ids.size ? ids : null;
 }

@@ -45,12 +45,18 @@ mano, no vuelven). **Departamentos Marcelo T** (id 3524951, Recoleta) es el que
 mas le gusta: en cada analisis, decir cuanto sale y si esta disponible esa
 noche. Para agregar otro, sumarlo al JSON con su id.
 
+Lo que se vio de Marcelo T en la serie de diciembre: no tiene precio fijo.
+Cambia la tarifa de todas las noches juntas, en escalones (76 -> 67 el 8/12,
+67 -> 63 el 16/12, 63 -> 91,5 el 22/12, precios de viernes), y del 9 al 23/12
+nunca aparecio disponible el mismo dia de la entrada. Mirar la serie antes de
+decir como viene.
+
 `data/descartados.json` es lo contrario: los que no quiere ver; la pagina no
 los muestra.
 
 ## Estado
 
 Recoleccion automatica prendida de nuevo el 20/10 (estuvo apagada del 24/9 al
-20/10). Muestrea los horizontes de siempre mas `NOCHES_FIJAS` (hoy 18, 19 y 20 de
+20/10). Muestrea los horizontes de siempre mas `NOCHES_FIJAS` (hoy 25, 26 y 27 de
 diciembre) en `recolectar.yml` y `muestra.yml`; mientras queden noches fijas por
 delante, la pagina publicada es de esas. Para apagar: crear `datos/PARAR`.
